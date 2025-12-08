@@ -2,6 +2,17 @@
 
 kNightFloat.era is a new era demonstrating how I think.
 
+## What's `kNightFloat`?
+
+Generally speaking, I have 2 main repos' types.
+
+1. 代码:
+   1. `EtherXXX`: 基础库, 取`以太`作典故, 每个库都是地基, 用以`聚沙成塔`
+   2. `BabelXXX`: 功能库, 取`巴别塔`作典故, 用`Ether`为地基来做的面向实用的库
+   3. to be continued...
+2. 文档:
+   1. to be continued...
+
 ## Name ? 名从何来
 
 天下学问, 惟**夜航船**中最难对付。"澹台明灭, 尧舜大禹"。然吾不知"夜航船"之英译, 仅能眼前肤浅一翻译: `NightFloat`。
@@ -22,12 +33,12 @@ Let's come to an era of `kNightFloat`.
 
 ## 技术栈 & Docs
 
-最崇拜的`刘宇飞`师兄手里有三板斧: `C++26`, `LaTeX`, `Jupyter`。他玩软硬件跟玩玩具似的, 那是我一辈子学不来的轻松。
+`刘宇飞`师兄手里有三板斧: `C++26`, `LaTeX`, `Jupyter`。他玩软硬件跟玩玩具似的, 那是我一辈子学不来的轻松。
 
 我能力较弱, 更多的精力在思考没用的东西。也对许多新事物感兴趣: 因此我给自己选择的技术栈如下:
 
 - 以`Julia`语言构建基本生态圈
-- 以`Python`语言构建外围生态圈(尤其是人工智能相关, 每必要死磕`Flux.jl`)
+- 以`Python`语言构建外围生态圈(尤其是人工智能相关, `pytorch`生态太好了, 没必要死磕`Flux.jl`)
 - 必要时选用`C`语言构建二进制可执行文件与动态链接库, 非必要不使用
 
 当然必要的`Docs`也是有必要的, 我选取的编写方式如下:
@@ -36,6 +47,8 @@ Let's come to an era of `kNightFloat`.
 - 以`Markdown`编写需要在社交媒体上传播的文档
 - 以`LaTeX`编写绝对严肃的文档, 非必要不使用
 
-## What's `kNightFloat`?
+有时候, 我也需要使用白板来呈现我的思维过程: 尽管`tikz`很自由, 但终究是`不便之物`。
+
+## More Questions...
 
 ...to be continued.
