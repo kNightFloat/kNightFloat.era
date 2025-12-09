@@ -2,7 +2,7 @@
 
 kNightFloat.era is a new era demonstrating how I think.
 
-## Name ? 名从何来
+## Name? 名从何来
 
 天下学问, 惟[夜航船](https://zh.wikipedia.org/wiki/%E5%A4%9C%E8%88%AA%E8%88%B9)中最难对付。"澹台明灭, 尧舜大禹"。然吾不知"夜航船"之英译, 仅能眼前肤浅一翻译: `NightFloat`。
 
@@ -20,17 +20,20 @@ When it comes to `Float`, the word `Flow` is also OK. However, this is a `GPGPU`
 
 Let's come to an era of `kNightFloat`.
 
-## What's `kNightFloat`?
+## What's `kNightFloat`? 内涵几何
 
 Generally speaking, I have 2 main repos' types.
 
 1. 代码 / 代码文档:
-   1. `EtherXXX`: 基础库, 取[以太](https://en.wikipedia.org/wiki/Aether_(classical_element))作典故, 每个库都是地基, 是偏**理论**的**稳定**库, 可能库底层会有相互依赖, 故名之
-   2. `BabelXXX`: 功能库, 取[巴别塔](https://en.wikipedia.org/wiki/Tower_of_Babel)作典故, 拼接`Ether`为地基来做的面向实际应用的库, 偏工程**应用**的库, `聚沙成塔`--`聚 Ether 作 Babel`, 故名之
-   3. `IcarusXXX`: 测试库, 取[伊卡洛斯](https://en.wikipedia.org/wiki/Icarus)作典故, 因为是大胆想法的测试库, 随时有风险并遭遇废弃, 与`Icarus`精神一致, 同时该`repo`会配以变动频繁的文档, 是**实验性**的库, 随时可能向`EtherXXX`或`BabelXXX`库转换, 故名之
-   4. to be continued...
-2. 文章 / 诗词:
-   1. to be continued...
+   1. `EtherXXX`: *理论基础库*, 取[以太](https://en.wikipedia.org/wiki/Aether_(classical_element))作典故, 每个库都是地基, 是偏**理论**的**稳定**库, 可能库底层会有相互依赖, 故名之
+   2. `BabelXXX`: *功能应用库*, 取[巴别塔](https://en.wikipedia.org/wiki/Tower_of_Babel)作典故, 拼接`Ether`为地基来做的面向实际应用的库, 偏工程**应用**的库, `聚沙成塔`--`聚 Ether 作 Babel`, 故名之
+   3. `IcarusXXX`: *测试开拓库*, 取[伊卡洛斯](https://en.wikipedia.org/wiki/Icarus)作典故, 因为是大胆想法的测试库, 随时有风险并遭遇废弃, 与`Icarus`精神一致, 同时该`repo`会配以变动频繁的文档, 是**实验性**的库, 随时可能向`EtherXXX`或`BabelXXX`库转换, 故名之
+   4. `NymphsXXX`: *知识代码库*, 取[宁芙](https://en.wikipedia.org/wiki/Nymph)作典故, 因宁芙出没于自然, 且幻化出许多景观风貌, 取其用意作知识型代码仓库, 故名之
+2. 诗词 / 文章评论:
+   1. `BowAwayXXX`: *逻辑杂文库*, 取[屈原](https://en.wikipedia.org/wiki/Qu_Yuan)作典故, 《离骚》乃华丽退场, 以`BowAway`取名合适。该库存放社会观察与社会评论, 以共产党员的身份+唯物主义辩证法的思考观察世间百态, 故名之
+   2. `GhostPoemXXX`: *散装诗词库*, 取[李贺](https://en.wikipedia.org/wiki/Li_He)作典故, 因为李贺诗文神鬼, 又有"诗袋"作典故, 该库存放各类诗歌以及诗歌背后的故事。故名之
+   3. `ChoenixXXX`: *故事文章库*, 取[孔子](https://en.wikipedia.org/wiki/Confucius)作典故, "楚狂接舆, 唱曰: 凤兮凤兮, 何德之衰?", 另`phoenix`有凤凰之意, 故名之
+   4. `RideWindXXX`: *文理幻想库*, 取[列御寇](https://en.wikipedia.org/wiki/Lie_Yukou)作典故, "列子御风而行", 横跨文理, 行世间之非常事——故名之
 
 ## 技术栈 & Docs
 
@@ -53,6 +56,6 @@ Generally speaking, I have 2 main repos' types.
 - 以[`Xournal++`](https://xournalpp.github.io/)为主, 作为手写草稿纸
 - 以[`RNote`](https://github.com/flxzt/rnote)为辅, 作为手写白板
 
-## More Questions...
+## More Questions & 施工中
 
 ...to be continued.
