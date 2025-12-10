@@ -2,12 +2,10 @@
 
 kNightFloat.era is a new era demonstrating how I think.
 
-<!-- ![代码 - 文档 - 圣骑士 - 夜航船](appendix/NightFloat.jpg) -->
-
 <center>
 <img src="appendix/NightFloat.jpg" width=60%>
 <br>
-代码 - 知识 - 诗歌 - 文档 - 圣骑士 - 夜航船 - 浮点 - 设备
+代码 - 知识 - 工程 - 诗歌 - 文档 - 圣骑士 - 夜航船 - 浮点 - 设备
 </center>
 
 ## Name? 名从何来
