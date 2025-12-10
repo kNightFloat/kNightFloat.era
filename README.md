@@ -2,6 +2,14 @@
 
 kNightFloat.era is a new era demonstrating how I think.
 
+<!-- ![代码 - 文档 - 圣骑士 - 夜航船](appendix/NightFloat.jpg) -->
+
+<center>
+<img src="appendix/NightFloat.jpg" width=60%>
+<br>
+代码 - 知识 - 诗歌 - 文档 - 圣骑士 - 夜航船 - 浮点 - 设备
+</center>
+
 ## Name? 名从何来
 
 天下学问, 惟[夜航船](https://zh.wikipedia.org/wiki/%E5%A4%9C%E8%88%AA%E8%88%B9)中最难对付。"澹台明灭, 尧舜大禹"。然吾不知"夜航船"之英译, 仅能眼前肤浅一翻译: `NightFloat`。
