@@ -36,10 +36,10 @@ Generally speaking, I have 2 main repos' types.
    3. `IcarusXXX`: *测试开拓库*, 取[伊卡洛斯](https://en.wikipedia.org/wiki/Icarus)作典故, 因为是大胆想法的测试库, 随时有风险并遭遇废弃, 与`Icarus`精神一致, 同时该`repo`会配以变动频繁的文档, 是**实验性**的库, 随时可能向`EtherXXX`或`BabelXXX`库转换, 故名之
    4. `NymphsXXX`: *知识代码库*, 取[宁芙](https://en.wikipedia.org/wiki/Nymph)作典故, 因宁芙出没于自然, 且幻化出许多景观风貌, 取其用意作知识型代码仓库, 故名之
 2. 诗词 / 文章评论:
-   1. `BowAwayXXX`: *逻辑杂文库*, 取[屈原](https://en.wikipedia.org/wiki/Qu_Yuan)作典故, 《离骚》乃华丽退场, 以`BowAway`取名合适。该库存放社会观察与社会评论, 以共产党员的身份+唯物主义辩证法的思考观察世间百态, 故名之
-   2. `GhostPoemXXX`: *散装诗词库*, 取[李贺](https://en.wikipedia.org/wiki/Li_He)作典故, 因为李贺诗文神鬼, 又有"诗袋"作典故, 该库存放各类诗歌以及诗歌背后的故事。故名之
-   3. `ChoenixXXX`: *故事文章库*, 取[孔子](https://en.wikipedia.org/wiki/Confucius)作典故, "楚狂接舆, 唱曰: 凤兮凤兮, 何德之衰?", 另`phoenix`有凤凰之意, 故名之
-   4. `RideWindXXX`: *文理幻想库*, 取[列御寇](https://en.wikipedia.org/wiki/Lie_Yukou)作典故, "列子御风而行", 横跨文理, 行世间之非常事——故名之
+   1. `QuYuanXXX`: *逻辑杂文库*, 取[屈原](https://en.wikipedia.org/wiki/Qu_Yuan)作典故, 该库存放社会观察与社会评论, 以共产党员的身份+唯物主义辩证法的思考观察世间百态, 故名之
+   2. `GhostPoetryXXX`: *散装诗词库*, 取[李贺](https://en.wikipedia.org/wiki/Li_He)作典故, 因为李贺诗文神鬼, 又有"诗袋"作典故, 该库存放各类诗歌以及诗歌背后的故事。故名之
+   3. `PhoenixXXX`: *故事文章库*, 取[孔子](https://en.wikipedia.org/wiki/Confucius)作典故, "楚狂接舆, 唱曰: 凤兮凤兮, 何德之衰?", 另`phoenix`有凤凰之意, 在[逆转裁判](https://en.wikipedia.org/wiki/Ace_Attorney)中也是主角[成步堂龙一](https://en.wikipedia.org/wiki/Phoenix_Wright)的英文名, 有多多重含义, 也隐喻该库具有, 故名之
+   4. `YuKouXXX`: *文理幻想库*, 取[列御寇](https://en.wikipedia.org/wiki/Lie_Yukou)作典故, "列子御风而行", 横跨文理, 行世间之非常事——故名之
 
 ## 技术栈 & Docs
 
